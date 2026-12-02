@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="55 -15 1966 1765" width="1911px" height="1780px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="1660" y1="580" x2="1650" y2="580" style="stroke:#333;stroke-width:1;"/>
+   <line x1="199" y1="1100" x2="189" y2="1100" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1650" y1="580" x2="199" y2="1100" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1652.5" y1="580" x2="1656.0355339059" y2="583.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1652.5" y1="580" x2="1656.0355339059" y2="576.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1103.5355339059" style="stroke:#333;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1096.4644660941" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1841" y1="600" x2="1851" y2="600" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1842" y1="730" x2="1832" y2="730" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1851" y1="600" x2="1842" y2="730" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1848.5" y1="600" x2="1844.9644660941" y2="603.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1848.5" y1="600" x2="1844.9644660941" y2="596.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1837" y1="730" x2="1840.5355339059" y2="733.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1837" y1="730" x2="1840.5355339059" y2="726.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="182" y1="170" x2="192" y2="170" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="600" y1="40" x2="610" y2="40" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="192" y1="170" x2="600" y2="40" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="189.5" y1="170" x2="185.96446609407" y2="173.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="189.5" y1="170" x2="185.96446609407" y2="166.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="605" y1="40" x2="601.46446609407" y2="43.535533905933" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="605" y1="40" x2="601.46446609407" y2="36.464466094067" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="182" y1="110" x2="192" y2="110" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="390" y1="240" x2="400" y2="240" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="192" y1="110" x2="390" y2="240" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="189.5" y1="110" x2="185.96446609407" y2="113.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="189.5" y1="110" x2="185.96446609407" y2="106.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="395" y1="240" x2="391.46446609407" y2="243.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="395" y1="240" x2="391.46446609407" y2="236.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="80" y1="130" x2="70" y2="130" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="70" y1="650" x2="80" y2="650" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="70" y1="130" x2="70" y2="650" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="72.5" y1="130" x2="76.035533905933" y2="133.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="72.5" y1="130" x2="76.035533905933" y2="126.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="75" y1="650" x2="71.464466094067" y2="653.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="75" y1="650" x2="71.464466094067" y2="646.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1440" y1="150" x2="1430" y2="150" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1430" y1="150" x2="1047" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1432.5" y1="150" x2="1436.0355339059" y2="153.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1432.5" y1="150" x2="1436.0355339059" y2="146.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1440" y1="50" x2="1430" y2="50" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="1473" y1="1080" x2="1463" y2="1080" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="1430" y1="50" x2="1473" y2="1080" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="1432.5" y1="50" x2="1436.0355339059" y2="53.535533905933" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1432.5" y1="50" x2="1436.0355339059" y2="46.464466094067" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1468" y1="1080" x2="1471.5355339059" y2="1083.5355339059" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1468" y1="1080" x2="1471.5355339059" y2="1076.4644660941" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1360" y1="820" x2="1350" y2="820" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="192" y1="50" x2="182" y2="50" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="1350" y1="820" x2="192" y2="50" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="1352.5" y1="820" x2="1356.0355339059" y2="823.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1352.5" y1="820" x2="1356.0355339059" y2="816.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="187" y1="50" x2="190.53553390593" y2="53.535533905933" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="187" y1="50" x2="190.53553390593" y2="46.464466094067" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="1360" y1="860" x2="1350" y2="860" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1047" y1="1320" x2="1037" y2="1320" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1350" y1="860" x2="1047" y2="1320" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1352.5" y1="860" x2="1356.0355339059" y2="863.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1352.5" y1="860" x2="1356.0355339059" y2="856.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1042" y1="1320" x2="1045.5355339059" y2="1323.5355339059" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1042" y1="1320" x2="1045.5355339059" y2="1316.4644660941" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1360" y1="880" x2="1350" y2="880" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="222" y1="650" x2="212" y2="650" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1350" y1="880" x2="222" y2="650" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1352.5" y1="880" x2="1356.0355339059" y2="883.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1352.5" y1="880" x2="1356.0355339059" y2="876.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="653.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="646.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1360" y1="840" x2="1350" y2="840" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="528" y1="380" x2="518" y2="380" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1350" y1="840" x2="528" y2="380" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1352.5" y1="840" x2="1356.0355339059" y2="843.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1352.5" y1="840" x2="1356.0355339059" y2="836.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="383.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="376.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1360" y1="900" x2="1350" y2="900" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1350" y1="900" x2="1047" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1352.5" y1="900" x2="1356.0355339059" y2="903.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1352.5" y1="900" x2="1356.0355339059" y2="896.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="400" y1="260" x2="390" y2="260" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="390" y1="110" x2="400" y2="110" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="390" y1="260" x2="390" y2="110" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="392.5" y1="260" x2="396.03553390593" y2="263.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="392.5" y1="260" x2="396.03553390593" y2="256.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="395" y1="110" x2="391.46446609407" y2="113.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="395" y1="110" x2="391.46446609407" y2="106.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="90" y1="390" x2="80" y2="390" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="70" y1="50" x2="80" y2="50" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="80" y1="390" x2="70" y2="50" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="82.5" y1="390" x2="86.035533905933" y2="393.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="82.5" y1="390" x2="86.035533905933" y2="386.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="75" y1="50" x2="71.464466094067" y2="53.535533905933" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="75" y1="50" x2="71.464466094067" y2="46.464466094067" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="90" y1="410" x2="80" y2="410" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="70" y1="650" x2="80" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="80" y1="410" x2="70" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="82.5" y1="410" x2="86.035533905933" y2="413.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="82.5" y1="410" x2="86.035533905933" y2="406.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="75" y1="650" x2="71.464466094067" y2="653.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="75" y1="650" x2="71.464466094067" y2="646.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="192" y1="370" x2="202" y2="370" style="stroke:#333;stroke-width:1;"/>
+   <line x1="390" y1="380" x2="400" y2="380" style="stroke:#333;stroke-width:1;"/>
+   <line x1="202" y1="370" x2="390" y2="380" style="stroke:#333;stroke-width:1;"/>
+   <line x1="199.5" y1="370" x2="195.96446609407" y2="373.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="199.5" y1="370" x2="195.96446609407" y2="366.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="395" y1="380" x2="391.46446609407" y2="383.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="395" y1="380" x2="391.46446609407" y2="376.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1463" y1="1100" x2="1473" y2="1100" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1690" y1="730" x2="1700" y2="730" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1473" y1="1100" x2="1690" y2="730" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="1470.5" y1="1100" x2="1466.9644660941" y2="1103.5355339059" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1470.5" y1="1100" x2="1466.9644660941" y2="1096.4644660941" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="733.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="726.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="1320" y1="1240" x2="1310" y2="1240" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1310" y1="1240" x2="1047" y2="450" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1312.5" y1="1240" x2="1316.0355339059" y2="1243.5355339059" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1312.5" y1="1240" x2="1316.0355339059" y2="1236.4644660941" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1320" y1="1120" x2="1310" y2="1120" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="528" y1="380" x2="518" y2="380" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1310" y1="1120" x2="528" y2="380" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1312.5" y1="1120" x2="1316.0355339059" y2="1123.5355339059" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1312.5" y1="1120" x2="1316.0355339059" y2="1116.4644660941" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="383.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="376.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="390" y1="860" x2="380" y2="860" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="192" y1="50" x2="182" y2="50" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="380" y1="860" x2="192" y2="50" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="382.5" y1="860" x2="386.03553390593" y2="863.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="382.5" y1="860" x2="386.03553390593" y2="856.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="187" y1="50" x2="190.53553390593" y2="53.535533905933" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="187" y1="50" x2="190.53553390593" y2="46.464466094067" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="508" y1="840" x2="518" y2="840" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="1310" y1="1080" x2="1320" y2="1080" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="518" y1="840" x2="1310" y2="1080" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="515.5" y1="840" x2="511.96446609407" y2="843.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="515.5" y1="840" x2="511.96446609407" y2="836.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1315" y1="1080" x2="1311.4644660941" y2="1083.5355339059" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1315" y1="1080" x2="1311.4644660941" y2="1076.4644660941" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="508" y1="880" x2="518" y2="880" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="910" y1="1320" x2="920" y2="1320" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="518" y1="880" x2="910" y2="1320" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="515.5" y1="880" x2="511.96446609407" y2="883.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="515.5" y1="880" x2="511.96446609407" y2="876.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="915" y1="1320" x2="911.46446609407" y2="1323.5355339059" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="915" y1="1320" x2="911.46446609407" y2="1316.4644660941" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="920" y1="1340" x2="910" y2="1340" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="731" y1="40" x2="721" y2="40" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="910" y1="1340" x2="731" y2="40" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="912.5" y1="1340" x2="916.03553390593" y2="1343.5355339059" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="912.5" y1="1340" x2="916.03553390593" y2="1336.4644660941" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="726" y1="40" x2="729.53553390593" y2="43.535533905933" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="726" y1="40" x2="729.53553390593" y2="36.464466094067" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1037" y1="1220" x2="1047" y2="1220" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1047" y1="1220" x2="1047" y2="450" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="1044.5" y1="1220" x2="1040.9644660941" y2="1223.5355339059" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1044.5" y1="1220" x2="1040.9644660941" y2="1216.4644660941" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1037" y1="1280" x2="1047" y2="1280" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1047" y1="1280" x2="1047" y2="450" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1044.5" y1="1280" x2="1040.9644660941" y2="1283.5355339059" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1044.5" y1="1280" x2="1040.9644660941" y2="1276.4644660941" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="518" y1="420" x2="528" y2="420" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="600" y1="40" x2="610" y2="40" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="528" y1="420" x2="600" y2="40" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="525.5" y1="420" x2="521.96446609407" y2="423.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="525.5" y1="420" x2="521.96446609407" y2="416.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="605" y1="40" x2="601.46446609407" y2="43.535533905933" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="605" y1="40" x2="601.46446609407" y2="36.464466094067" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="400" y1="400" x2="390" y2="400" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="390" y1="240" x2="400" y2="240" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="390" y1="400" x2="390" y2="240" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="392.5" y1="400" x2="396.03553390593" y2="403.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="392.5" y1="400" x2="396.03553390593" y2="396.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="395" y1="240" x2="391.46446609407" y2="243.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="395" y1="240" x2="391.46446609407" y2="236.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="400" y1="460" x2="390" y2="460" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="222" y1="650" x2="212" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="390" y1="460" x2="222" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="392.5" y1="460" x2="396.03553390593" y2="463.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="392.5" y1="460" x2="396.03553390593" y2="456.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="653.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="646.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="910" y1="80" x2="900" y2="80" style="stroke:#333;stroke-width:1;"/>
+   <line x1="199" y1="1100" x2="189" y2="1100" style="stroke:#333;stroke-width:1;"/>
+   <line x1="900" y1="80" x2="199" y2="1100" style="stroke:#333;stroke-width:1;"/>
+   <line x1="902.5" y1="80" x2="906.03553390593" y2="83.535533905933" style="stroke:#333;stroke-width:2;"/>
+   <line x1="902.5" y1="80" x2="906.03553390593" y2="76.464466094067" style="stroke:#333;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1103.5355339059" style="stroke:#333;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1096.4644660941" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1064" y1="60" x2="1074" y2="60" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1690" y1="730" x2="1700" y2="730" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1074" y1="60" x2="1690" y2="730" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1071.5" y1="60" x2="1067.9644660941" y2="63.535533905933" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1071.5" y1="60" x2="1067.9644660941" y2="56.464466094067" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="733.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="726.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="910" y1="100" x2="900" y2="100" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="478" y1="240" x2="468" y2="240" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="900" y1="100" x2="478" y2="240" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="902.5" y1="100" x2="906.03553390593" y2="103.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="902.5" y1="100" x2="906.03553390593" y2="96.464466094067" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="473" y1="240" x2="476.53553390593" y2="243.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="473" y1="240" x2="476.53553390593" y2="236.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1064" y1="260" x2="1074" y2="260" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1310" y1="1080" x2="1320" y2="1080" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1074" y1="260" x2="1310" y2="1080" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1071.5" y1="260" x2="1067.9644660941" y2="263.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1071.5" y1="260" x2="1067.9644660941" y2="256.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1315" y1="1080" x2="1311.4644660941" y2="1083.5355339059" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1315" y1="1080" x2="1311.4644660941" y2="1076.4644660941" style="stroke:#333;stroke-width:2;"/>
+   <line x1="910" y1="200" x2="900" y2="200" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="920" y1="450" x2="930" y2="450" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="900" y1="200" x2="920" y2="450" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="902.5" y1="200" x2="906.03553390593" y2="203.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="902.5" y1="200" x2="906.03553390593" y2="196.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="925" y1="450" x2="921.46446609407" y2="453.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="925" y1="450" x2="921.46446609407" y2="446.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="910" y1="120" x2="900" y2="120" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="528" y1="380" x2="518" y2="380" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="900" y1="120" x2="528" y2="380" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="902.5" y1="120" x2="906.03553390593" y2="123.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="902.5" y1="120" x2="906.03553390593" y2="116.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="383.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="523" y1="380" x2="526.53553390593" y2="376.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1790" y1="260" x2="1780" y2="260" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="1499" y1="800" x2="1489" y2="800" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="1780" y1="260" x2="1499" y2="800" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="1782.5" y1="260" x2="1786.0355339059" y2="263.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1782.5" y1="260" x2="1786.0355339059" y2="256.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1494" y1="800" x2="1497.5355339059" y2="803.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1494" y1="800" x2="1497.5355339059" y2="796.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="1790" y1="380" x2="1780" y2="380" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1780" y1="380" x2="1047" y2="450" style="stroke:#333;stroke-width:1;"/>
+   <line x1="1782.5" y1="380" x2="1786.0355339059" y2="383.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1782.5" y1="380" x2="1786.0355339059" y2="376.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="1790" y1="280" x2="1780" y2="280" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1047" y1="450" x2="1037" y2="450" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1780" y1="280" x2="1047" y2="450" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="1782.5" y1="280" x2="1786.0355339059" y2="283.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1782.5" y1="280" x2="1786.0355339059" y2="276.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="453.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="1042" y1="450" x2="1045.5355339059" y2="446.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="930" y1="590" x2="920" y2="590" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="199" y1="1100" x2="189" y2="1100" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="920" y1="590" x2="199" y2="1100" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="922.5" y1="590" x2="926.03553390593" y2="593.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="922.5" y1="590" x2="926.03553390593" y2="586.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1103.5355339059" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="194" y1="1100" x2="197.53553390593" y2="1096.4644660941" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="1037" y1="610" x2="1047" y2="610" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1690" y1="730" x2="1700" y2="730" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1047" y1="610" x2="1690" y2="730" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="1044.5" y1="610" x2="1040.9644660941" y2="613.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1044.5" y1="610" x2="1040.9644660941" y2="606.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="733.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="1695" y1="730" x2="1691.4644660941" y2="726.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="930" y1="570" x2="920" y2="570" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="222" y1="650" x2="212" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="920" y1="570" x2="222" y2="650" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="922.5" y1="570" x2="926.03553390593" y2="573.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="922.5" y1="570" x2="926.03553390593" y2="566.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="653.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="217" y1="650" x2="220.53553390593" y2="646.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <rect width="111" height="20" x="610" y="10" style="fill:#007;stroke:black;"/>
+   <text width="111" height="20" x="615" y="24" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_anio_escolar</text>
+   <rect width="111" height="20" x="610" y="30" style="fill:#aea;stroke:black;"/>
+   <text width="111" height="20" x="615" y="44" style="fill:black;" font-family="Arial" font-size="16px">id_anio</text>
+   <rect width="111" height="20" x="610" y="50" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="615" y="64" style="fill:black;" font-family="Arial" font-size="16px">anio</text>
+   <rect width="111" height="20" x="610" y="70" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="615" y="84" style="fill:black;" font-family="Arial" font-size="16px">fecha_inicio</text>
+   <rect width="111" height="20" x="610" y="90" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="615" y="104" style="fill:black;" font-family="Arial" font-size="16px">fecha_fin</text>
+   <rect width="111" height="20" x="610" y="110" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="615" y="124" style="fill:black;" font-family="Arial" font-size="16px">vigente</text>
+   <rect width="109" height="20" x="80" y="1070" style="fill:#007;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1084" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_apoderado</text>
+   <rect width="109" height="20" x="80" y="1090" style="fill:#aea;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1104" style="fill:black;" font-family="Arial" font-size="16px">id_apoderado</text>
+   <rect width="109" height="20" x="80" y="1110" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1124" style="fill:black;" font-family="Arial" font-size="16px">ap_paterno</text>
+   <rect width="109" height="20" x="80" y="1130" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1144" style="fill:black;" font-family="Arial" font-size="16px">ap_materno</text>
+   <rect width="109" height="20" x="80" y="1150" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1164" style="fill:black;" font-family="Arial" font-size="16px">nombres</text>
+   <rect width="109" height="20" x="80" y="1170" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1184" style="fill:black;" font-family="Arial" font-size="16px">dni</text>
+   <rect width="109" height="20" x="80" y="1190" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1204" style="fill:black;" font-family="Arial" font-size="16px">parentesco</text>
+   <rect width="109" height="20" x="80" y="1210" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1224" style="fill:black;" font-family="Arial" font-size="16px">domicilio</text>
+   <rect width="109" height="20" x="80" y="1230" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1244" style="fill:black;" font-family="Arial" font-size="16px">centro_trabajo</text>
+   <rect width="109" height="20" x="80" y="1250" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1264" style="fill:black;" font-family="Arial" font-size="16px">telefono</text>
+   <rect width="109" height="20" x="80" y="1270" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1284" style="fill:black;" font-family="Arial" font-size="16px">email</text>
+   <rect width="109" height="20" x="80" y="1290" style="fill:none;stroke:black;"/>
+   <text width="109" height="20" x="85" y="1304" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="181" height="20" x="1660" y="550" style="fill:#007;stroke:black;"/>
+   <text width="181" height="20" x="1665" y="564" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_apoderado_estudiante</text>
+   <rect width="181" height="20" x="1660" y="570" style="fill:#aea;stroke:black;"/>
+   <text width="181" height="20" x="1665" y="584" style="fill:black;" font-family="Arial" font-size="16px">id_apoderado</text>
+   <rect width="181" height="20" x="1660" y="590" style="fill:#aea;stroke:black;"/>
+   <text width="181" height="20" x="1665" y="604" style="fill:black;" font-family="Arial" font-size="16px">id_estudiante</text>
+   <rect width="181" height="20" x="1660" y="610" style="fill:none;stroke:black;"/>
+   <text width="181" height="20" x="1665" y="624" style="fill:black;" font-family="Arial" font-size="16px">parentesco</text>
+   <rect width="102" height="20" x="80" y="20" style="fill:#007;stroke:black;"/>
+   <text width="102" height="20" x="85" y="34" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_asignatura</text>
+   <rect width="102" height="20" x="80" y="40" style="fill:#aea;stroke:black;"/>
+   <text width="102" height="20" x="85" y="54" style="fill:black;" font-family="Arial" font-size="16px">id_asignatura</text>
+   <rect width="102" height="20" x="80" y="60" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="74" style="fill:black;" font-family="Arial" font-size="16px">codigo</text>
+   <rect width="102" height="20" x="80" y="80" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="94" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="102" height="20" x="80" y="100" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="114" style="fill:black;" font-family="Arial" font-size="16px">id_grado</text>
+   <rect width="102" height="20" x="80" y="120" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="134" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="102" height="20" x="80" y="140" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="154" style="fill:black;" font-family="Arial" font-size="16px">aula</text>
+   <rect width="102" height="20" x="80" y="160" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="174" style="fill:black;" font-family="Arial" font-size="16px">id_anio</text>
+   <rect width="102" height="20" x="80" y="180" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="85" y="194" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="145" height="20" x="1440" y="0" style="fill:#007;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="14" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_asistencia</text>
+   <rect width="145" height="20" x="1440" y="20" style="fill:#aea;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="34" style="fill:black;" font-family="Arial" font-size="16px">id_asistencia</text>
+   <rect width="145" height="20" x="1440" y="40" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="54" style="fill:black;" font-family="Arial" font-size="16px">id_matricula</text>
+   <rect width="145" height="20" x="1440" y="60" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="74" style="fill:black;" font-family="Arial" font-size="16px">fecha</text>
+   <rect width="145" height="20" x="1440" y="80" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="94" style="fill:black;" font-family="Arial" font-size="16px">estado_asistencia</text>
+   <rect width="145" height="20" x="1440" y="100" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="114" style="fill:black;" font-family="Arial" font-size="16px">observaciones</text>
+   <rect width="145" height="20" x="1440" y="120" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="134" style="fill:black;" font-family="Arial" font-size="16px">justificacion_motivo</text>
+   <rect width="145" height="20" x="1440" y="140" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="154" style="fill:black;" font-family="Arial" font-size="16px">justificacion_por</text>
+   <rect width="145" height="20" x="1440" y="160" style="fill:none;stroke:black;"/>
+   <text width="145" height="20" x="1445" y="174" style="fill:black;" font-family="Arial" font-size="16px">justificacion_fecha</text>
+   <rect width="129" height="20" x="1360" y="770" style="fill:#007;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="784" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_cierre_docente</text>
+   <rect width="129" height="20" x="1360" y="790" style="fill:#aea;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="804" style="fill:black;" font-family="Arial" font-size="16px">id_cierre</text>
+   <rect width="129" height="20" x="1360" y="810" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="824" style="fill:black;" font-family="Arial" font-size="16px">id_asignatura</text>
+   <rect width="129" height="20" x="1360" y="830" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="844" style="fill:black;" font-family="Arial" font-size="16px">id_seccion</text>
+   <rect width="129" height="20" x="1360" y="850" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="864" style="fill:black;" font-family="Arial" font-size="16px">id_periodo</text>
+   <rect width="129" height="20" x="1360" y="870" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="884" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="129" height="20" x="1360" y="890" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="904" style="fill:black;" font-family="Arial" font-size="16px">cerrado_por</text>
+   <rect width="129" height="20" x="1360" y="910" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="924" style="fill:black;" font-family="Arial" font-size="16px">cerrado_fecha</text>
+   <rect width="129" height="20" x="1360" y="930" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="1365" y="944" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="132" height="20" x="1700" y="700" style="fill:#007;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="714" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_estudiante</text>
+   <rect width="132" height="20" x="1700" y="720" style="fill:#aea;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="734" style="fill:black;" font-family="Arial" font-size="16px">id_estudiante</text>
+   <rect width="132" height="20" x="1700" y="740" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="754" style="fill:black;" font-family="Arial" font-size="16px">nombres</text>
+   <rect width="132" height="20" x="1700" y="760" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="774" style="fill:black;" font-family="Arial" font-size="16px">ap_paterno</text>
+   <rect width="132" height="20" x="1700" y="780" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="794" style="fill:black;" font-family="Arial" font-size="16px">ap_materno</text>
+   <rect width="132" height="20" x="1700" y="800" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="814" style="fill:black;" font-family="Arial" font-size="16px">sexo</text>
+   <rect width="132" height="20" x="1700" y="820" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="834" style="fill:black;" font-family="Arial" font-size="16px">tipo_documento</text>
+   <rect width="132" height="20" x="1700" y="840" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="854" style="fill:black;" font-family="Arial" font-size="16px">nro_documento</text>
+   <rect width="132" height="20" x="1700" y="860" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="874" style="fill:black;" font-family="Arial" font-size="16px">fecha_nacimiento</text>
+   <rect width="132" height="20" x="1700" y="880" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="894" style="fill:black;" font-family="Arial" font-size="16px">telefono</text>
+   <rect width="132" height="20" x="1700" y="900" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="914" style="fill:black;" font-family="Arial" font-size="16px">celular</text>
+   <rect width="132" height="20" x="1700" y="920" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="934" style="fill:black;" font-family="Arial" font-size="16px">correo</text>
+   <rect width="132" height="20" x="1700" y="940" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="954" style="fill:black;" font-family="Arial" font-size="16px">direccion</text>
+   <rect width="132" height="20" x="1700" y="960" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="974" style="fill:black;" font-family="Arial" font-size="16px">foto</text>
+   <rect width="132" height="20" x="1700" y="980" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="1705" y="994" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="68" height="20" x="400" y="210" style="fill:#007;stroke:black;"/>
+   <text width="68" height="20" x="405" y="224" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_grado</text>
+   <rect width="68" height="20" x="400" y="230" style="fill:#aea;stroke:black;"/>
+   <text width="68" height="20" x="405" y="244" style="fill:black;" font-family="Arial" font-size="16px">id_grado</text>
+   <rect width="68" height="20" x="400" y="250" style="fill:none;stroke:black;"/>
+   <text width="68" height="20" x="405" y="264" style="fill:black;" font-family="Arial" font-size="16px">id_nivel</text>
+   <rect width="68" height="20" x="400" y="270" style="fill:none;stroke:black;"/>
+   <text width="68" height="20" x="405" y="284" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="102" height="20" x="90" y="320" style="fill:#007;stroke:black;"/>
+   <text width="102" height="20" x="95" y="334" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_horario</text>
+   <rect width="102" height="20" x="90" y="340" style="fill:#aea;stroke:black;"/>
+   <text width="102" height="20" x="95" y="354" style="fill:black;" font-family="Arial" font-size="16px">id_horario</text>
+   <rect width="102" height="20" x="90" y="360" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="374" style="fill:black;" font-family="Arial" font-size="16px">id_seccion</text>
+   <rect width="102" height="20" x="90" y="380" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="394" style="fill:black;" font-family="Arial" font-size="16px">id_asignatura</text>
+   <rect width="102" height="20" x="90" y="400" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="414" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="102" height="20" x="90" y="420" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="434" style="fill:black;" font-family="Arial" font-size="16px">dia</text>
+   <rect width="102" height="20" x="90" y="440" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="454" style="fill:black;" font-family="Arial" font-size="16px">hora_inicio</text>
+   <rect width="102" height="20" x="90" y="460" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="474" style="fill:black;" font-family="Arial" font-size="16px">hora_fin</text>
+   <rect width="102" height="20" x="90" y="480" style="fill:none;stroke:black;"/>
+   <text width="102" height="20" x="95" y="494" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="120" height="20" x="70" y="1450" style="fill:#007;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1464" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_institucion</text>
+   <rect width="120" height="20" x="70" y="1470" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1484" style="fill:black;" font-family="Arial" font-size="16px">codigo_modular</text>
+   <rect width="120" height="20" x="70" y="1490" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1504" style="fill:black;" font-family="Arial" font-size="16px">codigo_local</text>
+   <rect width="120" height="20" x="70" y="1510" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1524" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="120" height="20" x="70" y="1530" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1544" style="fill:black;" font-family="Arial" font-size="16px">director</text>
+   <rect width="120" height="20" x="70" y="1550" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1564" style="fill:black;" font-family="Arial" font-size="16px">ugel</text>
+   <rect width="120" height="20" x="70" y="1570" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1584" style="fill:black;" font-family="Arial" font-size="16px">gestion</text>
+   <rect width="120" height="20" x="70" y="1590" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1604" style="fill:black;" font-family="Arial" font-size="16px">modo_trabajo</text>
+   <rect width="120" height="20" x="70" y="1610" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1624" style="fill:black;" font-family="Arial" font-size="16px">direccion</text>
+   <rect width="120" height="20" x="70" y="1630" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1644" style="fill:black;" font-family="Arial" font-size="16px">telefono</text>
+   <rect width="120" height="20" x="70" y="1650" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1664" style="fill:black;" font-family="Arial" font-size="16px">correo</text>
+   <rect width="120" height="20" x="70" y="1670" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1684" style="fill:black;" font-family="Arial" font-size="16px">pagina_web</text>
+   <rect width="120" height="20" x="70" y="1690" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1704" style="fill:black;" font-family="Arial" font-size="16px">logo</text>
+   <rect width="120" height="20" x="70" y="1710" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1724" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="120" height="20" x="70" y="1730" style="fill:none;stroke:black;"/>
+   <text width="120" height="20" x="75" y="1744" style="fill:black;" font-family="Arial" font-size="16px">fecha_registro</text>
+   <rect width="129" height="20" x="370" y="1450" style="fill:#007;stroke:black;"/>
+   <text width="129" height="20" x="375" y="1464" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_intento_login</text>
+   <rect width="129" height="20" x="370" y="1470" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="375" y="1484" style="fill:black;" font-family="Arial" font-size="16px">ip</text>
+   <rect width="129" height="20" x="370" y="1490" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="375" y="1504" style="fill:black;" font-family="Arial" font-size="16px">intentos</text>
+   <rect width="129" height="20" x="370" y="1510" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="375" y="1524" style="fill:black;" font-family="Arial" font-size="16px">ultimo_intento</text>
+   <rect width="129" height="20" x="370" y="1530" style="fill:none;stroke:black;"/>
+   <text width="129" height="20" x="375" y="1544" style="fill:black;" font-family="Arial" font-size="16px">bloqueado_hasta</text>
+   <rect width="143" height="20" x="1320" y="1050" style="fill:#007;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1064" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_matricula</text>
+   <rect width="143" height="20" x="1320" y="1070" style="fill:#aea;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1084" style="fill:black;" font-family="Arial" font-size="16px">id_matricula</text>
+   <rect width="143" height="20" x="1320" y="1090" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1104" style="fill:black;" font-family="Arial" font-size="16px">id_estudiante</text>
+   <rect width="143" height="20" x="1320" y="1110" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1124" style="fill:black;" font-family="Arial" font-size="16px">id_seccion</text>
+   <rect width="143" height="20" x="1320" y="1130" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1144" style="fill:black;" font-family="Arial" font-size="16px">codigo</text>
+   <rect width="143" height="20" x="1320" y="1150" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1164" style="fill:black;" font-family="Arial" font-size="16px">fecha_matricula</text>
+   <rect width="143" height="20" x="1320" y="1170" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1184" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="143" height="20" x="1320" y="1190" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1204" style="fill:black;" font-family="Arial" font-size="16px">habilitacion</text>
+   <rect width="143" height="20" x="1320" y="1210" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1224" style="fill:black;" font-family="Arial" font-size="16px">habilitacion_motivo</text>
+   <rect width="143" height="20" x="1320" y="1230" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1244" style="fill:black;" font-family="Arial" font-size="16px">habilitacion_por</text>
+   <rect width="143" height="20" x="1320" y="1250" style="fill:none;stroke:black;"/>
+   <text width="143" height="20" x="1325" y="1264" style="fill:black;" font-family="Arial" font-size="16px">habilitacion_fecha</text>
+   <rect width="64" height="20" x="400" y="80" style="fill:#007;stroke:black;"/>
+   <text width="64" height="20" x="405" y="94" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_nivel</text>
+   <rect width="64" height="20" x="400" y="100" style="fill:#aea;stroke:black;"/>
+   <text width="64" height="20" x="405" y="114" style="fill:black;" font-family="Arial" font-size="16px">id_nivel</text>
+   <rect width="64" height="20" x="400" y="120" style="fill:none;stroke:black;"/>
+   <text width="64" height="20" x="405" y="134" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="118" height="20" x="390" y="790" style="fill:#007;stroke:black;"/>
+   <text width="118" height="20" x="395" y="804" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_nota</text>
+   <rect width="118" height="20" x="390" y="810" style="fill:#aea;stroke:black;"/>
+   <text width="118" height="20" x="395" y="824" style="fill:black;" font-family="Arial" font-size="16px">id_nota</text>
+   <rect width="118" height="20" x="390" y="830" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="844" style="fill:black;" font-family="Arial" font-size="16px">id_matricula</text>
+   <rect width="118" height="20" x="390" y="850" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="864" style="fill:black;" font-family="Arial" font-size="16px">id_asignatura</text>
+   <rect width="118" height="20" x="390" y="870" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="884" style="fill:black;" font-family="Arial" font-size="16px">id_periodo</text>
+   <rect width="118" height="20" x="390" y="890" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="904" style="fill:black;" font-family="Arial" font-size="16px">tipo_evaluacion</text>
+   <rect width="118" height="20" x="390" y="910" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="924" style="fill:black;" font-family="Arial" font-size="16px">nota_num</text>
+   <rect width="118" height="20" x="390" y="930" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="944" style="fill:black;" font-family="Arial" font-size="16px">nota_literal</text>
+   <rect width="118" height="20" x="390" y="950" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="964" style="fill:black;" font-family="Arial" font-size="16px">observaciones</text>
+   <rect width="118" height="20" x="390" y="970" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="395" y="984" style="fill:black;" font-family="Arial" font-size="16px">conclusion</text>
+   <rect width="117" height="20" x="920" y="1170" style="fill:#007;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1184" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_periodo</text>
+   <rect width="117" height="20" x="920" y="1190" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1204" style="fill:black;" font-family="Arial" font-size="16px">cerrado</text>
+   <rect width="117" height="20" x="920" y="1210" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1224" style="fill:black;" font-family="Arial" font-size="16px">cerrado_por</text>
+   <rect width="117" height="20" x="920" y="1230" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1244" style="fill:black;" font-family="Arial" font-size="16px">cerrado_fecha</text>
+   <rect width="117" height="20" x="920" y="1250" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1264" style="fill:black;" font-family="Arial" font-size="16px">reabierto</text>
+   <rect width="117" height="20" x="920" y="1270" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1284" style="fill:black;" font-family="Arial" font-size="16px">reabierto_por</text>
+   <rect width="117" height="20" x="920" y="1290" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1304" style="fill:black;" font-family="Arial" font-size="16px">reabierto_fecha</text>
+   <rect width="117" height="20" x="920" y="1310" style="fill:#aea;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1324" style="fill:black;" font-family="Arial" font-size="16px">id_periodo</text>
+   <rect width="117" height="20" x="920" y="1330" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1344" style="fill:black;" font-family="Arial" font-size="16px">id_anio</text>
+   <rect width="117" height="20" x="920" y="1350" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1364" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="117" height="20" x="920" y="1370" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1384" style="fill:black;" font-family="Arial" font-size="16px">bimestre</text>
+   <rect width="117" height="20" x="920" y="1390" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1404" style="fill:black;" font-family="Arial" font-size="16px">fecha_inicio</text>
+   <rect width="117" height="20" x="920" y="1410" style="fill:none;stroke:black;"/>
+   <text width="117" height="20" x="925" y="1424" style="fill:black;" font-family="Arial" font-size="16px">fecha_fin</text>
+   <rect width="132" height="20" x="80" y="620" style="fill:#007;stroke:black;"/>
+   <text width="132" height="20" x="85" y="634" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_personal</text>
+   <rect width="132" height="20" x="80" y="640" style="fill:#aea;stroke:black;"/>
+   <text width="132" height="20" x="85" y="654" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="132" height="20" x="80" y="660" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="674" style="fill:black;" font-family="Arial" font-size="16px">tipo_documento</text>
+   <rect width="132" height="20" x="80" y="680" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="694" style="fill:black;" font-family="Arial" font-size="16px">nro_documento</text>
+   <rect width="132" height="20" x="80" y="700" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="714" style="fill:black;" font-family="Arial" font-size="16px">ap_paterno</text>
+   <rect width="132" height="20" x="80" y="720" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="734" style="fill:black;" font-family="Arial" font-size="16px">ap_materno</text>
+   <rect width="132" height="20" x="80" y="740" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="754" style="fill:black;" font-family="Arial" font-size="16px">nombres</text>
+   <rect width="132" height="20" x="80" y="760" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="774" style="fill:black;" font-family="Arial" font-size="16px">sexo</text>
+   <rect width="132" height="20" x="80" y="780" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="794" style="fill:black;" font-family="Arial" font-size="16px">fecha_nacimiento</text>
+   <rect width="132" height="20" x="80" y="800" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="814" style="fill:black;" font-family="Arial" font-size="16px">nro_colegiatura</text>
+   <rect width="132" height="20" x="80" y="820" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="834" style="fill:black;" font-family="Arial" font-size="16px">especialidad</text>
+   <rect width="132" height="20" x="80" y="840" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="854" style="fill:black;" font-family="Arial" font-size="16px">telefono</text>
+   <rect width="132" height="20" x="80" y="860" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="874" style="fill:black;" font-family="Arial" font-size="16px">correo</text>
+   <rect width="132" height="20" x="80" y="880" style="fill:none;stroke:black;"/>
+   <text width="132" height="20" x="85" y="894" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="118" height="20" x="400" y="350" style="fill:#007;stroke:black;"/>
+   <text width="118" height="20" x="405" y="364" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_seccion</text>
+   <rect width="118" height="20" x="400" y="370" style="fill:#aea;stroke:black;"/>
+   <text width="118" height="20" x="405" y="384" style="fill:black;" font-family="Arial" font-size="16px">id_seccion</text>
+   <rect width="118" height="20" x="400" y="390" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="404" style="fill:black;" font-family="Arial" font-size="16px">id_grado</text>
+   <rect width="118" height="20" x="400" y="410" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="424" style="fill:black;" font-family="Arial" font-size="16px">id_anio</text>
+   <rect width="118" height="20" x="400" y="430" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="444" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="118" height="20" x="400" y="450" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="464" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="118" height="20" x="400" y="470" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="484" style="fill:black;" font-family="Arial" font-size="16px">aula</text>
+   <rect width="118" height="20" x="400" y="490" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="504" style="fill:black;" font-family="Arial" font-size="16px">capacidad_max</text>
+   <rect width="118" height="20" x="400" y="510" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="524" style="fill:black;" font-family="Arial" font-size="16px">turno</text>
+   <rect width="118" height="20" x="400" y="530" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="405" y="544" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="154" height="20" x="910" y="10" style="fill:#007;stroke:black;"/>
+   <text width="154" height="20" x="915" y="24" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_solicitud_matricula</text>
+   <rect width="154" height="20" x="910" y="30" style="fill:#aea;stroke:black;"/>
+   <text width="154" height="20" x="915" y="44" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="154" height="20" x="910" y="50" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="64" style="fill:black;" font-family="Arial" font-size="16px">id_estudiante</text>
+   <rect width="154" height="20" x="910" y="70" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="84" style="fill:black;" font-family="Arial" font-size="16px">id_apoderado</text>
+   <rect width="154" height="20" x="910" y="90" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="104" style="fill:black;" font-family="Arial" font-size="16px">id_grado</text>
+   <rect width="154" height="20" x="910" y="110" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="124" style="fill:black;" font-family="Arial" font-size="16px">id_seccion</text>
+   <rect width="154" height="20" x="910" y="130" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="144" style="fill:black;" font-family="Arial" font-size="16px">motivo</text>
+   <rect width="154" height="20" x="910" y="150" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="164" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="154" height="20" x="910" y="170" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="184" style="fill:black;" font-family="Arial" font-size="16px">fecha_solicitud</text>
+   <rect width="154" height="20" x="910" y="190" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="204" style="fill:black;" font-family="Arial" font-size="16px">resuelto_por</text>
+   <rect width="154" height="20" x="910" y="210" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="224" style="fill:black;" font-family="Arial" font-size="16px">resuelto_fecha</text>
+   <rect width="154" height="20" x="910" y="230" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="244" style="fill:black;" font-family="Arial" font-size="16px">motivo_rechazo</text>
+   <rect width="154" height="20" x="910" y="250" style="fill:none;stroke:black;"/>
+   <text width="154" height="20" x="915" y="264" style="fill:black;" font-family="Arial" font-size="16px">id_matricula</text>
+   <rect width="161" height="20" x="1790" y="210" style="fill:#007;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="224" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_solicitud_reapertura</text>
+   <rect width="161" height="20" x="1790" y="230" style="fill:#aea;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="244" style="fill:black;" font-family="Arial" font-size="16px">id_solicitud</text>
+   <rect width="161" height="20" x="1790" y="250" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="264" style="fill:black;" font-family="Arial" font-size="16px">id_cierre</text>
+   <rect width="161" height="20" x="1790" y="270" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="284" style="fill:black;" font-family="Arial" font-size="16px">solicitado_por</text>
+   <rect width="161" height="20" x="1790" y="290" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="304" style="fill:black;" font-family="Arial" font-size="16px">motivo</text>
+   <rect width="161" height="20" x="1790" y="310" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="324" style="fill:black;" font-family="Arial" font-size="16px">fecha_solicitud</text>
+   <rect width="161" height="20" x="1790" y="330" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="344" style="fill:black;" font-family="Arial" font-size="16px">fuera_plazo</text>
+   <rect width="161" height="20" x="1790" y="350" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="364" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="161" height="20" x="1790" y="370" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="384" style="fill:black;" font-family="Arial" font-size="16px">resuelto_por</text>
+   <rect width="161" height="20" x="1790" y="390" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="404" style="fill:black;" font-family="Arial" font-size="16px">resuelto_fecha</text>
+   <rect width="161" height="20" x="1790" y="410" style="fill:none;stroke:black;"/>
+   <text width="161" height="20" x="1795" y="424" style="fill:black;" font-family="Arial" font-size="16px">excepcion</text>
+   <rect width="107" height="20" x="930" y="420" style="fill:#007;stroke:black;"/>
+   <text width="107" height="20" x="935" y="434" style="fill:#fff;" font-family="Arial" font-size="16px"> tb_usuario</text>
+   <rect width="107" height="20" x="930" y="440" style="fill:#aea;stroke:black;"/>
+   <text width="107" height="20" x="935" y="454" style="fill:black;" font-family="Arial" font-size="16px">id_usuario</text>
+   <rect width="107" height="20" x="930" y="460" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="474" style="fill:black;" font-family="Arial" font-size="16px">username</text>
+   <rect width="107" height="20" x="930" y="480" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="494" style="fill:black;" font-family="Arial" font-size="16px">nombres</text>
+   <rect width="107" height="20" x="930" y="500" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="514" style="fill:black;" font-family="Arial" font-size="16px">clave_hash</text>
+   <rect width="107" height="20" x="930" y="520" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="534" style="fill:black;" font-family="Arial" font-size="16px">correo</text>
+   <rect width="107" height="20" x="930" y="540" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="554" style="fill:black;" font-family="Arial" font-size="16px">rol</text>
+   <rect width="107" height="20" x="930" y="560" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="574" style="fill:black;" font-family="Arial" font-size="16px">id_personal</text>
+   <rect width="107" height="20" x="930" y="580" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="594" style="fill:black;" font-family="Arial" font-size="16px">id_apoderado</text>
+   <rect width="107" height="20" x="930" y="600" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="614" style="fill:black;" font-family="Arial" font-size="16px">id_estudiante</text>
+   <rect width="107" height="20" x="930" y="620" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="634" style="fill:black;" font-family="Arial" font-size="16px">estado</text>
+   <rect width="107" height="20" x="930" y="640" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="935" y="654" style="fill:black;" font-family="Arial" font-size="16px">fecha_registro</text>
+</svg>

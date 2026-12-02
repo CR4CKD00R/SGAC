@@ -1,0 +1,26 @@
+USUARIOS DE PRUEBA — SGAC
+Cuentas incluidas en la base de datos de ejemplo (sql/sgac_instalacion_completa.sql).
+Clave de todas las cuentas: 12345678
+
+Director
+- Admin
+
+Secretaría General
+- secretaria_lucia
+- secretaria_carmen
+
+Administrativo
+- administrativo
+
+Docente
+- 42019244 (Alonso Alfaro Huaman)
+
+Apoderado
+- 68010015 (Jeremy Espinoza Medina)
+- 50979909 (Fiorella Aguilar Miranda)
+
+Estudiante
+- 75982679 (Kevin Aguilar Miranda)
+
+Los usuarios de docente, apoderado y estudiante usan su DNI como usuario.
+La base incluye 872 usuarios en total.

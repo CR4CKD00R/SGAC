@@ -1,0 +1,33 @@
+# .htaccess — URLs limpias y protección de carpetas internas.
+
+# No listar el contenido de las carpetas.
+Options -Indexes
+
+# Cabeceras de seguridad (solo si el módulo está activo).
+# "always" para que también salgan en redirecciones y errores.
+# CSP restringida al propio origen: el sistema no usa mapas
+# ni recursos externos.
+<IfModule mod_headers.c>
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; form-action 'self'; frame-ancestors 'self'"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+RewriteEngine On
+
+# URLs limpias: /institucion abre modulos/institucion.php, y así
+# con cada módulo de la versión básica.
+RewriteRule ^institucion/?$ modulos/institucion.php [L]
+RewriteRule ^usuarios/?$ modulos/usuarios.php [L]
+RewriteRule ^estructura/?$ modulos/estructura.php [L]
+RewriteRule ^docentes/?$ modulos/docentes.php [L]
+RewriteRule ^asignaturas/?$ modulos/asignaturas.php [L]
+RewriteRule ^estudiantes/?$ modulos/estudiantes.php [L]
+RewriteRule ^matriculas/?$ modulos/matriculas.php [L]
+RewriteRule ^constancia/?$ modulos/constancia.php [L]
+RewriteRule ^habilitacion/?$ modulos/habilitacion.php [L]
+RewriteRule ^inicio/?$ dashboard.php [L]
+
+# Bloquear el acceso directo a la configuración y al SQL.
+RewriteRule ^(config|sql)/ - [F,L]
