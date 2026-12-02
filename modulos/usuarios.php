@@ -598,7 +598,7 @@ require_once $base_app . '/includes/sidebar.php';
                 <a class="btn btn-sm btn-primary" href="<?= BASE_URL ?>modulos/usuarios.php?accion=editar&id=<?= (int)$u['id_usuario'] ?>">Editar</a>
                 <a class="btn btn-sm btn-secondary" href="<?= BASE_URL ?>modulos/usuarios.php?accion=clave&id=<?= (int)$u['id_usuario'] ?>">Cambiar clave</a>
                 <?php if ((int)$u['id_usuario'] !== $id_usuario_sesion): ?>
-                <form method="post" action="usuarios.php" class="d-inline">
+                <form method="post" action="usuarios.php" class="d-inline<?= (int)$u['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$u['estado'] === 1): ?> data-mensaje="¿Desactivar al usuario <?= htmlspecialchars($u['nombres'] ?? $u['username']) ?>? Podrás reactivarlo cuando lo necesites."<?php endif; ?>>
                     <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                     <input type="hidden" name="op" value="estado">
                     <input type="hidden" name="id" value="<?= (int)$u['id_usuario'] ?>">

@@ -942,7 +942,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <button class="btn btn-sm btn-outline-primary" type="submit">Generar cuenta</button>
                 </form>
                 <?php endif; ?>
-                <form method="post" action="estudiantes.php" class="d-inline">
+                <form method="post" action="estudiantes.php" class="d-inline<?= (int)$e['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$e['estado'] === 1): ?> data-mensaje="¿Desactivar al estudiante <?= htmlspecialchars(nombreCompleto($e)) ?>? Podrás reactivarlo cuando lo necesites."<?php endif; ?>>
                     <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                     <input type="hidden" name="op" value="estudiante_estado">
                     <input type="hidden" name="id" value="<?= (int)$e['id_estudiante'] ?>">
@@ -1203,7 +1203,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <button class="btn btn-sm btn-outline-primary" type="submit">Generar cuenta</button>
                 </form>
                 <?php endif; ?>
-                <form method="post" action="estudiantes.php" class="d-inline">
+                <form method="post" action="estudiantes.php" class="d-inline<?= (int)$a['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$a['estado'] === 1): ?> data-mensaje="¿Desactivar al apoderado <?= htmlspecialchars(nombreCompleto($a)) ?>? Podrás reactivarlo cuando lo necesites."<?php endif; ?>>
                     <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                     <input type="hidden" name="op" value="apoderado_estado">
                     <input type="hidden" name="id" value="<?= (int)$a['id_apoderado'] ?>">

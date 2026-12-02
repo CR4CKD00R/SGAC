@@ -903,7 +903,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <?php if ($puede_gestionar_asig): ?>
                     <td>
                         <a class="btn btn-sm btn-primary" href="<?= BASE_URL ?>modulos/asignaturas.php?accion=editar_asig&id=<?= (int)$a['id_asignatura'] ?>">Editar</a>
-                        <form method="post" action="asignaturas.php" class="d-inline">
+                        <form method="post" action="asignaturas.php" class="d-inline<?= (int)$a['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$a['estado'] === 1): ?> data-mensaje="¿Desactivar la asignatura <?= htmlspecialchars($a['nombre']) ?>? Podrás reactivarla cuando lo necesites."<?php endif; ?>>
                             <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                             <input type="hidden" name="op" value="asig_estado">
                             <input type="hidden" name="id" value="<?= (int)$a['id_asignatura'] ?>">
@@ -1148,7 +1148,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <?php if ($puede_gestionar_hor): ?>
                     <td class="acciones">
                         <a class="btn btn-sm btn-primary" href="<?= BASE_URL ?>modulos/asignaturas.php?accion=editar_hor&id=<?= (int)$h['id_horario'] ?>#form-horario">Editar</a>
-                        <form method="post" action="asignaturas.php" class="d-inline">
+                        <form method="post" action="asignaturas.php" class="d-inline<?= (int)$h['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$h['estado'] === 1): ?> data-mensaje="¿Desactivar esta hora del horario? Podrás reactivarla cuando lo necesites."<?php endif; ?>>
                             <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                             <input type="hidden" name="op" value="hor_estado">
                             <input type="hidden" name="id" value="<?= (int)$h['id_horario'] ?>">

@@ -579,7 +579,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <td>
                         <a class="btn btn-sm btn-primary" href="<?= BASE_URL ?>modulos/estructura.php?accion=editar_seccion&id=<?= (int)$s['id_seccion'] ?>">Editar</a>
                         <?php if ((int)$s['estado'] === 1): ?>
-                        <form method="post" action="estructura.php" class="d-inline">
+                        <form method="post" action="estructura.php" class="d-inline form-confirmar" data-mensaje="¿Desactivar la sección <?= htmlspecialchars($s['nombre']) ?>? Podrás reactivarla cuando lo necesites.">
                             <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                             <input type="hidden" name="op" value="seccion_estado">
                             <input type="hidden" name="id_seccion" value="<?= (int)$s['id_seccion'] ?>">

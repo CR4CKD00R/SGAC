@@ -545,7 +545,7 @@ require_once $base_app . '/includes/sidebar.php';
                     <button class="btn btn-sm btn-outline-primary" type="submit">Crear acceso</button>
                 </form>
                 <?php endif; ?>
-                <form method="post" action="docentes.php" class="d-inline">
+                <form method="post" action="docentes.php" class="d-inline<?= (int)$d['estado'] === 1 ? ' form-confirmar' : '' ?>"<?php if ((int)$d['estado'] === 1): ?> data-mensaje="¿Desactivar al docente <?= htmlspecialchars(nombrePersonal($d)) ?>? Podrás reactivarlo cuando lo necesites."<?php endif; ?>>
                     <input type="hidden" name="csrf_token" value="<?= tokenCsrf() ?>">
                     <input type="hidden" name="op" value="estado">
                     <input type="hidden" name="id" value="<?= (int)$d['id_personal'] ?>">
